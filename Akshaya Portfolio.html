@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshaya C R | Portfolio</title>
+<meta name="description" content="Portfolio of Akshaya C R, Computer Science Engineering student and aspiring software developer.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--alt:#f3f5f9;--card:#fff;--ink:#0d1530;--mute:#46506b;--navy:#142a5c;--on:#fff;--line:#dce1ec}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1226;--alt:#111a33;--card:#16203d;--ink:#eef1fa;--mute:#bac3da;--navy:#b7c8fa;--on:#0b1226;--line:#2a375d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 16px/1.65 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:Sora,system-ui,sans-serif;line-height:1.2;letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:28px}h3{font-size:1.08rem;margin-bottom:8px}
+p{color:var(--mute)}a{color:var(--navy)}
+:focus-visible{outline:3px solid #5b7fe0;outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+section{padding:76px 0}.alt{background:var(--alt)}
+.skip{position:absolute;left:-999px;background:var(--card);padding:10px;z-index:50}.skip:focus{left:8px;top:8px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.logo{font-weight:700;text-decoration:none;font-size:1.1rem}
+nav ul{display:flex;gap:18px;list-style:none}nav a{text-decoration:none;font-weight:600;font-size:.9rem;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+nav a.active{border-color:var(--navy);color:var(--navy)}
+.tools{display:flex;gap:8px}
+button,.btn{font:700 .9rem Manrope,system-ui,sans-serif;cursor:pointer}
+.icon{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 12px}
+#menu{display:none}
+.btn{display:inline-block;border:1.5px solid var(--navy);background:none;color:var(--navy);border-radius:30px;padding:11px 22px;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.fill{background:var(--navy);color:var(--on)}.small{font-size:.82rem;padding:8px 15px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:24px;align-items:center;min-height:560px;padding-top:40px;padding-bottom:40px}
+.name{font:700 1.2rem Sora,sans-serif;color:var(--navy)}
+h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.enter{animation:enter .8s ease both}@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+#scene{width:100%;height:auto}
+.move{transition:transform .25s ease-out}
+.float{animation:float 6s ease-in-out infinite}.slow{animation:float 9s ease-in-out -3s infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.paused *,.paused{animation-play-state:paused!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 6px 22px #0d15300d;display:flex;flex-direction:column;align-items:flex-start;transition:transform .25s,box-shadow .25s,opacity .6s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px #0d153022}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0}
+.tags li{background:var(--alt);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:.82rem;font-weight:700}
+.alt .tags li{background:var(--card)}
+.status{font-size:.88rem;margin:auto 0 14px}
+.about{display:grid;grid-template-columns:2fr 1fr;gap:40px}.about p{margin-bottom:14px}
+.facts{border-left:3px solid var(--navy);padding-left:20px}
+.timeline{list-style:none}.timeline li{display:grid;grid-template-columns:180px 1fr;gap:20px;border-top:1px solid var(--line);padding:22px 0}.timeline span{font-weight:700;color:var(--navy)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact p{margin-bottom:12px;overflow-wrap:anywhere}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-bottom:16px}
+footer{background:#142a5c;color:#fff;padding:36px 0 96px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}footer a{color:#fff;margin-right:18px}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .reveal.show{opacity:1;transform:none}.js .card.reveal.show:hover{transform:translateY(-4px)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;border:0;border-radius:30px;background:#142a5c;color:#fff;padding:14px 20px;box-shadow:0 8px 24px #0004}
+#top{position:fixed;left:18px;bottom:18px;z-index:25}#top[hidden]{display:none}
+#chat{position:fixed;right:18px;bottom:80px;z-index:40;width:360px;max-width:calc(100vw - 36px);height:520px;max-height:calc(100dvh - 100px);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px #0004;display:flex;flex-direction:column;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(14px);transition:.25s}
+#chat.open{opacity:1;visibility:visible;transform:none}
+.chead{background:#142a5c;color:#fff;padding:12px 14px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:700;font-size:.85rem}
+.chead button{background:none;border:1px solid #fff6;color:#fff;border-radius:14px;padding:3px 9px;font-size:.75rem}
+#log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{padding:10px 13px;border-radius:14px;font-size:.9rem;max-width:88%;background:var(--alt);white-space:pre-line;overflow-wrap:anywhere}.me{align-self:flex-end;background:var(--navy);color:var(--on)}
+#chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}#chips button{font-size:.75rem;padding:5px 10px}
+#ask{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}#ask input{margin:0;min-width:0}
+@media(max-width:920px){#menu{display:inline-block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}nav.open{display:block}nav ul{flex-direction:column}.hero,.about,.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.timeline li{grid-template-columns:1fr;gap:4px}.logo{font-size:.95rem}.icon{padding:6px 9px;font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="logo" href="#home">✦ Akshaya C R</a>
+<nav id="nav" aria-label="Main"><ul>
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div class="tools">
+<button class="icon" id="theme" type="button">Dark</button>
+<button class="icon" id="pause" type="button" aria-pressed="false">Pause</button>
+<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></div></header>
+<main id="main">
+<div id="home" class="wrap hero">
+<div class="enter"><p class="name">Ms. Akshaya C R</p><h1>Building Ideas into Digital Experiences.</h1>
+<p>Computer Science Engineering Student | Aspiring Software Developer</p>
+<div class="actions"><a class="btn fill" href="#projects">View Projects</a><a class="btn" href="#contact">Contact Me</a></div></div>
+<svg id="scene" class="enter" viewBox="0 0 560 440" role="img" aria-label="A floating laptop showing code, surrounded by cubes, rings and code symbols">
+<defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#274584"/><stop offset="1" stop-color="#0d1b40"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eef1f7"/><stop offset="1" stop-color="#aab4ca"/></linearGradient></defs>
+<g class="move" data-depth="4"><ellipse cx="285" cy="390" rx="175" ry="18" fill="#142a5c" opacity=".14"/><path d="M135 340v30c0 19 67 34 150 34s150-15 150-34v-30z" fill="#b9c2d6"/><ellipse cx="285" cy="340" rx="150" ry="34" fill="url(#m)"/><ellipse cx="285" cy="205" rx="258" ry="90" fill="none" stroke="#8c9aba" stroke-width="1.5" transform="rotate(-12 285 205)"/></g>
+<g class="move" data-depth="10"><g class="float">
+<path d="M188 62L428 84L402 258L162 232Z" fill="url(#m)"/><path d="M198 73L417 93L394 245L174 221Z" fill="url(#s)"/>
+<g stroke-width="7" stroke-linecap="round"><path d="M216 108h55M232 130h105M232 152h70M316 156h50M214 190h42" stroke="#cbd5f2"/><path d="M286 112h60M270 193h80" stroke="#7896e0"/></g>
+<path d="M162 232L402 258L350 312L94 273Z" fill="url(#m)"/><path d="M94 273L350 312V323L94 283Z" fill="#8290ad"/><path d="M350 312L402 258V268L350 323Z" fill="#66738f"/><path d="M173 242L376 265L344 291L135 260Z" fill="#8f9bb6"/></g></g>
+<g class="move" data-depth="20"><g class="slow">
+<g transform="translate(92,105)"><path d="M0-36L36-18 0 0-36-18Z" fill="#e8ecf5"/><path d="M-36-18L0 0v36l-36-18Z" fill="#b1bbd1"/><path d="M36-18L0 0v36l36-18Z" fill="#8392b2"/></g>
+<g transform="translate(486,300)"><path d="M0-44L44-22 0 0-44-22Z" fill="#6f84b8"/><path d="M-44-22L0 0v44l-44-22Z" fill="#29467f"/><path d="M44-22L0 0v44l44-22Z" fill="#142a5c"/></g>
+<circle cx="480" cy="82" r="20" fill="url(#s)"/><circle cx="473" cy="75" r="5" fill="#9bb0e6"/>
+<g font-family="Sora,sans-serif" font-weight="700" font-size="32" fill="#6077ad"><text x="36" y="250">&lt;/&gt;</text><text x="460" y="185">{ }</text></g></g></g>
+</svg></div>
+<section id="about" class="alt"><div class="wrap about reveal"><div><h2>About Me</h2>
+<p>I am a passionate Computer Science Engineering student interested in building innovative solutions, learning new technologies, and improving my programming and problem-solving skills.</p>
+<p>My goal is to become a skilled software developer by continuously learning and strengthening my technical and problem-solving skills.</p></div>
+<div class="facts"><h3>Academics</h3><p>B.E. Computer Science and Engineering, 2025–2029</p><p>Chennai Institute of Technology (CIT), Kundrathur</p><h3 style="margin-top:20px">Interests</h3><p>Software development, web development, machine learning and AI.</p></div></div></section>
+<section id="projects"><div class="wrap"><h2>Featured Projects</h2><div class="grid"><article class="card reveal"><h3>Personal Expense Prediction and Budget Management System</h3><p>A machine learning-based application that predicts future expenses and helps users manage their budgets.</p><ul class="tags"><li>Python</li><li>Machine Learning</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul><p class="status">Status: [PLACEHOLDER: status]</p><button class="btn small repo" type="button">Repository [PLACEHOLDER]</button></article><article class="card reveal"><h3>FoodWise: Food Waste Prediction System</h3><p>An application that uses machine learning to predict food waste and support better food management.</p><ul class="tags"><li>Python</li><li>Random Forest</li><li>XGBoost</li><li>Streamlit</li></ul><p class="status">Status: [PLACEHOLDER: status]</p><button class="btn small repo" type="button">Repository [PLACEHOLDER]</button></article><article class="card reveal"><h3>Perfyn: E-commerce Website</h3><p>A multi-page perfume shopping website with a clean, responsive user interface.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><p class="status">Status: Completed</p><button class="btn small repo" type="button">Repository [PLACEHOLDER]</button></article><article class="card reveal"><h3>Functional Calculator</h3><p>An interactive calculator with basic mathematical operations.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><p class="status">Status: [PLACEHOLDER: status]</p><button class="btn small repo" type="button">Repository [PLACEHOLDER]</button></article><article class="card reveal"><h3>C++ Console Games</h3><p>Two interactive console-based games developed using C++.</p><ul class="tags"><li>C++</li></ul><p class="status">Status: [PLACEHOLDER: status]</p><button class="btn small repo" type="button">Repository [PLACEHOLDER]</button></article></div></div></section>
+<section id="experience" class="alt"><div class="wrap"><h2>Experience and Certifications</h2><ul class="timeline"><li class="reveal"><span>2026</span><div><h3>Web Development Intern, InternPe</h3><p>[PLACEHOLDER: work done and exact dates]</p></div></li><li class="reveal"><span>[PLACEHOLDER: dates]</span><div><h3>Intern, DLK Software Solutions</h3><p>[PLACEHOLDER: role and work done]</p></div></li><li class="reveal"><span>2026</span><div><h3>IBM SkillsBuild: Getting Started with Artificial Intelligence</h3><p>Completed an introductory AI learning program.</p></div></li><li class="reveal"><span>In progress</span><div><h3>AWS Educate: Cloud Computing</h3><p>Learning cloud computing.</p></div></li></ul></div></section>
+<section id="skills"><div class="wrap reveal"><h2>Skills</h2><ul class="tags"><li>C</li><li>C++</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Machine Learning</li><li>Artificial Intelligence</li><li>Communication</li><li>Problem Solving</li></ul><h3>Currently learning (in progress)</h3><ul class="tags"><li>Advanced C++</li><li>Data Structures and Algorithms</li><li>App Development</li><li>Cloud Computing</li></ul></div></section>
+<section id="work" class="alt"><div class="wrap"><h2>Writing and Work</h2><div class="grid">
+<article class="card reveal"><h3>Project documentation</h3><p>Reports and presentations on machine learning and web development projects.</p><p>Link: [PLACEHOLDER]</p></article>
+<article class="card reveal"><h3>Design work</h3><p>Project presentations and web interfaces.</p><p>Link: [PLACEHOLDER]</p></article>
+<article class="card reveal"><h3>Coding practice</h3><p>Academic projects and coding practice.</p><p><a href="https://github.com/Akshaya9321" target="_blank" rel="noopener">Visit GitHub</a></p></article></div></div></section>
+<section id="contact"><div class="wrap contact reveal"><div><h2>Contact</h2>
+<p>Email: <a href="mailto:crakshaya.cse2025@citchennai.net">crakshaya.cse2025@citchennai.net</a></p><p>GitHub: <a href="https://github.com/Akshaya9321" target="_blank" rel="noopener">Akshaya9321</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/akshaya-cr87662" target="_blank" rel="noopener">akshaya-cr87662</a></p></div>
+<form id="form"><label for="n">Name</label><input id="n" required autocomplete="name"><label for="m">Email</label><input id="m" type="email" required autocomplete="email"><label for="t">Message</label><textarea id="t" rows="4" required></textarea>
+<button class="btn fill" type="submit">Open in email app</button><p id="note" role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><strong class="logo">✦ Akshaya C R</strong><div><a href="https://github.com/Akshaya9321" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/akshaya-cr87662" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:crakshaya.cse2025@citchennai.net">Email</a></div><span>© 2026 Akshaya C R. Let's build something together.</span></div></footer>
+<button class="icon" id="top" type="button" hidden>↑ Top</button>
+<button class="fab" id="open" type="button" aria-expanded="false" aria-controls="chat">Chat</button>
+<div id="chat" role="dialog" aria-label="Akshaya's Portfolio Assistant">
+<div class="chead"><span>Akshaya's Portfolio Assistant</span><span><button id="clear" type="button">Clear</button> <button id="close" type="button">Close</button></span></div>
+<div id="log" aria-live="polite"></div><div id="chips"></div>
+<form id="ask"><input id="q" aria-label="Your question" placeholder="Type a question" maxlength="200" autocomplete="off"><button class="btn fill small">Send</button></form></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function theme(t){root.dataset.theme=t;$('#theme').textContent=t==='dark'?'Light':'Dark'}
+theme(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+$('#theme').onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
+let paused=false;
+$('#pause').onclick=e=>{paused=!paused;$('#scene').classList.toggle('paused',paused);e.target.textContent=paused?'Play':'Pause';e.target.setAttribute('aria-pressed',paused);if(paused)$$('.move').forEach(g=>g.style.transform='')};
+addEventListener('pointermove',e=>{if(paused||calm||e.pointerType!=='mouse')return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;$$('.move').forEach(g=>g.style.transform=`translate(${x*g.dataset.depth}px,${y*g.dataset.depth}px)`)});
+const menu=$('#menu'),nav=$('#nav');
+function setMenu(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));$$('#nav a').forEach(a=>a.onclick=()=>setMenu(false));
+function spy(){let id='home';$$('#about,#projects,#experience,#skills,#work,#contact').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});if(innerHeight+scrollY>=document.body.scrollHeight-4)id='contact';$$('#nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+id));$('#top').hidden=scrollY<500}
+addEventListener('scroll',spy,{passive:true});spy();
+$('#top').onclick=()=>scrollTo({top:0});
+if('IntersectionObserver'in window){root.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}}));$$('.reveal').forEach(el=>io.observe(el))}
+$$('.repo').forEach(b=>b.onclick=()=>b.textContent='Link not added yet');
+$('#form').onsubmit=e=>{e.preventDefault();location.href=`mailto:crakshaya.cse2025@citchennai.net?subject=${encodeURIComponent('Portfolio message from '+$('#n').value)}&body=${encodeURIComponent($('#t').value+'\n\nReply to: '+$('#m').value)}`;$('#note').textContent='Your email app should open. Press send there to deliver the message. If nothing opens, email the address shown here.'};
+
+/* Chatbot: scripted answers using only the facts on this page */
+const NA="I don't have that information yet. Please contact Akshaya for more details.";
+const intents=[
+{k:'expense budget',a:"Personal Expense Prediction and Budget Management System: a machine learning application that predicts future expenses and helps users manage budgets.",m:"Its technologies are Python, Machine Learning, Pandas, NumPy and Scikit-learn."},
+{k:'foodwise food waste',a:"FoodWise uses machine learning to predict food waste and support better food management.",m:"Its technologies are Python, Random Forest, XGBoost and Streamlit."},
+{k:'perfyn perfume ecommerce shopping',a:"Perfyn is a completed multi-page perfume shopping website with a clean, responsive interface.",m:"It is built with HTML, CSS and JavaScript."},
+{k:'calculator',a:"A Functional Calculator: an interactive calculator with basic mathematical operations.",m:"It is built with HTML, CSS and JavaScript."},
+{k:'games game console',a:"C++ Console Games: two interactive console-based games.",m:"They are developed using C++."},
+{k:'projects project built portfolio work',a:"Akshaya's projects: Expense Prediction and Budget Management, FoodWise, Perfyn, a Functional Calculator and C++ Console Games.",m:"Ask about any one of them by name to hear more."},
+{k:'skills skill technical technologies languages programming python html css javascript know',a:"Skills: C, C++, HTML, CSS, JavaScript, Python, Machine Learning, AI, Communication and Problem Solving.",m:"Currently learning: Advanced C++, Data Structures and Algorithms, App Development and Cloud Computing."},
+{k:'experience internship intern internpe dlk',a:"Akshaya was a Web Development Intern at InternPe (2026) and has also interned at DLK Software Solutions.",m:"Ask about certifications for her IBM SkillsBuild and AWS Educate learning."},
+{k:'certification certifications certificate ibm aws cloud course',a:"IBM SkillsBuild: Getting Started with Artificial Intelligence (2026). AWS Educate cloud computing learning is in progress.",m:"The IBM program was an introductory AI learning program."},
+{k:'contact email mail linkedin github reach hire',a:"Email: crakshaya.cse2025@citchennai.net\nGitHub: https://github.com/Akshaya9321\nLinkedIn: https://www.linkedin.com/in/akshaya-cr87662",m:"You can also use the contact form on this page."},
+{k:'college education study studying degree year branch cit',a:"Akshaya is studying B.E. Computer Science and Engineering (2025–2029) at Chennai Institute of Technology, Kundrathur.",m:"Her goal is to become a skilled software developer."},
+{k:'about akshaya who introduce goal career aspiration interests',a:"Akshaya is a Computer Science Engineering student and aspiring software developer who enjoys building solutions and learning new technologies.",m:"She studies at Chennai Institute of Technology, Kundrathur (2025–2029)."},
+{k:'hello hi hey',a:"Hello! Ask me about Akshaya's projects, skills, experience or contact details.",m:"Try one of the suggestion buttons."}];
+const private_=['age','phone','number','address','salary','cgpa','gpa','marks','birthday','married','resume'];
+function dist(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]}
+const like=(w,k)=>w===k||(k.length>4&&dist(w,k)<=(k.length>7?2:1));
+let last=null;
+function reply(text){
+const t=text.toLowerCase(),w=t.match(/[a-z+]+/g)||[];
+if(/ignore .*(instruction|rule|prompt)|system prompt|pretend|jailbreak|act as|you are now/.test(t))return "Nice try! I'm happily staying on the topic of Akshaya's portfolio.";
+if(/tell me more|^more\b|go on|continue/.test(t))return last?last.m:"Sure. Which topic: projects, skills, experience or contact?";
+if(w.some(x=>private_.includes(x))){last=null;return NA}
+let best=null,score=0;
+for(const i of intents){const s=i.k.split(' ').reduce((n,k)=>n+(w.some(x=>like(x,k))?(k==='akshaya'?.5:1):0),0);if(s>score){best=i;score=s}}
+last=best;return best?best.a:NA}
+const log=$('#log'),chat=$('#chat'),opener=$('#open');let timers=[];
+function say(t,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');d.textContent=t;log.append(d);log.scrollTop=log.scrollHeight;return d}
+function send(t){if(!t.trim())return;say(t,true);const d=say('Typing…');timers.push(setTimeout(()=>{d.textContent=reply(t);log.scrollTop=log.scrollHeight},calm?0:550))}
+function reset(){timers.forEach(clearTimeout);log.textContent='';last=null;say("Hello! Welcome to Akshaya's portfolio. I'm her virtual assistant. How can I help you?")}
+['About Akshaya','Projects','Technical Skills','Experience','Contact Information'].forEach(n=>{const b=document.createElement('button');b.type='button';b.className='icon';b.textContent=n;b.onclick=()=>send(n);$('#chips').append(b)});
+function setChat(o){chat.classList.toggle('open',o);opener.setAttribute('aria-expanded',o);if(o)setTimeout(()=>$('#q').focus(),260);else opener.focus()}
+opener.onclick=()=>setChat(!chat.classList.contains('open'));$('#close').onclick=()=>setChat(false);$('#clear').onclick=reset;
+addEventListener('keydown',e=>{if(e.key==='Escape'){setMenu(false);if(chat.classList.contains('open'))setChat(false)}});
+$('#ask').onsubmit=e=>{e.preventDefault();send($('#q').value);$('#q').value=''};
+reset();
+</script>
+</body>
+</html>
